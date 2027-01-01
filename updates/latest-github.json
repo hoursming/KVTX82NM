@@ -1,72 +1,72 @@
 {
   "schema": 1,
-  "version": "0.1.1.1",
+  "version": "0.1.1.2",
   "release_date": "2027-01-01",
   "notes": [
-    "KVTX82NM 首个公开基准包。",
-    "包含 Windows 桌面入口与运行所需组件。",
-    "默认启用 AtomGit 和 GitHub 更新源。"
+    "KVTX82NM `0.1.1.2` 更新包。",
+    "修正跨日状态计数、每日奖励列表显示条件和重复获得时的首次标记。",
+    "保留 `0.1.1.1` 作为最早公开版本。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-launcher.bin",
-      "sha256": "029d4434a71f6f022937770cdf80d1953efeee68dc60d4b7170c9c8f7e661a49",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-launcher.bin",
+      "sha256": "5e5c4cfa5f40d98b0f417c16fcce39af1dd2f074ba4bd4c357dbe8936cbae4ef",
       "size": 4574720,
       "target": "开始游戏.exe"
     },
     {
       "name": "bridge-seele-dll",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-dll.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-dll.bin",
       "sha256": "a2f65e5d2638e95c882850865f2bb66d394cd45df5c5f166696ab9963216ea8e",
       "size": 583680,
       "target": "bridge/seele.dll"
     },
     {
       "name": "bridge-seele-inject-exe",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-inject-exe.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-inject-exe.bin",
       "sha256": "f1ad5780a6433065f89e8f21ecaa404fa939e43a03fae17bf8ded4662bd66cf5",
       "size": 162304,
       "target": "bridge/SeeleInject.exe"
     },
     {
       "name": "bridge-seele-inject-dll",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-inject-dll.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-inject-dll.bin",
       "sha256": "e7bf19cf14a06f4409091e7269f9f046d0093336befef6408d049cf83ab1ec93",
       "size": 14848,
       "target": "bridge/SeeleInject.dll"
     },
     {
       "name": "bridge-seele-inject-deps",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-inject-deps.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-inject-deps.bin",
       "sha256": "1663536b05d2a6d03270a4ba15dd43a4b88fd3355fa5b132bc61520202877552",
       "size": 427,
       "target": "bridge/SeeleInject.deps.json"
     },
     {
       "name": "bridge-seele-inject-runtimeconfig",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-inject-runtimeconfig.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-inject-runtimeconfig.bin",
       "sha256": "2ca90a18bac3b48286c20acd3c1ae4f83fa38de5acf4b2f8cdd277bf90dc9bd7",
       "size": 449,
       "target": "bridge/SeeleInject.runtimeconfig.json"
     },
     {
       "name": "bridge-seele-public-key",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-seele-public-key.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-seele-public-key.bin",
       "sha256": "11cdc71279b0875843fd1283a994f5b12171822064f39fe46442890533d964ad",
       "size": 124,
       "target": "bridge/seele_sdk_public_key.txt"
     },
     {
       "name": "bridge-inject-watch",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-inject-watch.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-inject-watch.bin",
       "sha256": "3b5be5d6cf672a638f053bc6eabe35d716dc00f93f3519115e11683c1c0d7ddb",
       "size": 1440,
       "target": "bridge/inject-watch.ps1"
     },
     {
       "name": "bridge-start-inject-watch",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.1/v0.1.1.1-bridge-start-inject-watch.bin",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.1.2/v0.1.1.2-bridge-start-inject-watch.bin",
       "sha256": "c57a474ed9857dac4c85381c347e876e6ebf9c241ca0b8f4ad100f195c99318e",
       "size": 3860,
       "target": "bridge/Start-Inject-Watch.ps1"
