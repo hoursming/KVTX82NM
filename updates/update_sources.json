@@ -1,0 +1,10 @@
+[
+  {
+    "name": "AtomGit",
+    "manifest_url": "https://api.atomgit.com/api/v5/repos/hoursming/KVTX82NM/raw/updates/latest-atomgit.json"
+  },
+  {
+    "name": "GitHub",
+    "manifest_url": "https://raw.githubusercontent.com/hoursming/KVTX82NM/main/updates/latest-github.json"
+  }
+]
