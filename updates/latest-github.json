@@ -1,75 +1,19 @@
 {
   "schema": 1,
-  "version": "0.1.2.1",
+  "version": "0.1.2.2",
   "release_date": "2027-01-02",
   "notes": [
-    "KVTX82NM 0.1.2.1",
-    "旧版升级并重启后，请再次检查更新。若提示补装服务端，请下载校验并安装，目标构建 2027.01.01.224516。",
-    "修复点击本地启动无反应和首次安装下载中断问题。"
+    "- 修复未登录时将已更新资源误判为基础版本的问题，仍会拦截真实的版本不匹配。",
+    "- 存档页改为显示角色数量和游戏内货币名称，移除文字头像。",
+    "- 新增账号服务配置检查。此补丁不改变登录认证，配置不一致导致的登录失败仍未解决。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-launcher.bin",
-      "sha256": "065cc2329b169a8908e5d4c1f45e0c27ff39f5b5e4c2939c1b5669d07a23c7d7",
-      "size": 4638208,
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.2/v0.1.2.2-launcher.bin",
+      "sha256": "5d13e24e4704f7614b42e558dd8c3d57662c65c9d0112b2c1a9b264eb603825f",
+      "size": 4642816,
       "target": "开始游戏.exe"
-    },
-    {
-      "name": "bridge-seele-dll",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-dll.bin",
-      "sha256": "a2f65e5d2638e95c882850865f2bb66d394cd45df5c5f166696ab9963216ea8e",
-      "size": 583680,
-      "target": "bridge/seele.dll"
-    },
-    {
-      "name": "bridge-seele-inject-exe",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-inject-exe.bin",
-      "sha256": "f1ad5780a6433065f89e8f21ecaa404fa939e43a03fae17bf8ded4662bd66cf5",
-      "size": 162304,
-      "target": "bridge/SeeleInject.exe"
-    },
-    {
-      "name": "bridge-seele-inject-dll",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-inject-dll.bin",
-      "sha256": "e7bf19cf14a06f4409091e7269f9f046d0093336befef6408d049cf83ab1ec93",
-      "size": 14848,
-      "target": "bridge/SeeleInject.dll"
-    },
-    {
-      "name": "bridge-seele-inject-deps",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-inject-deps.bin",
-      "sha256": "1663536b05d2a6d03270a4ba15dd43a4b88fd3355fa5b132bc61520202877552",
-      "size": 427,
-      "target": "bridge/SeeleInject.deps.json"
-    },
-    {
-      "name": "bridge-seele-inject-runtimeconfig",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-inject-runtimeconfig.bin",
-      "sha256": "2ca90a18bac3b48286c20acd3c1ae4f83fa38de5acf4b2f8cdd277bf90dc9bd7",
-      "size": 449,
-      "target": "bridge/SeeleInject.runtimeconfig.json"
-    },
-    {
-      "name": "bridge-seele-public-key",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-seele-public-key.bin",
-      "sha256": "11cdc71279b0875843fd1283a994f5b12171822064f39fe46442890533d964ad",
-      "size": 124,
-      "target": "bridge/seele_sdk_public_key.txt"
-    },
-    {
-      "name": "bridge-inject-watch",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-inject-watch.bin",
-      "sha256": "3b5be5d6cf672a638f053bc6eabe35d716dc00f93f3519115e11683c1c0d7ddb",
-      "size": 1440,
-      "target": "bridge/inject-watch.ps1"
-    },
-    {
-      "name": "bridge-start-inject-watch",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/v0.1.2.1-bridge-start-inject-watch.bin",
-      "sha256": "c57a474ed9857dac4c85381c347e876e6ebf9c241ca0b8f4ad100f195c99318e",
-      "size": 3860,
-      "target": "bridge/Start-Inject-Watch.ps1"
     }
   ],
   "server": {
