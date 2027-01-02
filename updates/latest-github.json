@@ -1,26 +1,34 @@
 {
   "schema": 1,
-  "version": "0.1.2.3",
+  "version": "0.1.2.4",
   "release_date": "2027-01-02",
   "notes": [
-    "- 启动器启动和本地启动时自动同步账号服务的通信公钥，修复首次安装或更新后登录请求被拒绝的问题。",
-    "- 在线更新不再固定或覆盖每套安装独立的账号通信配置。",
-    "- 此补丁仅更新启动器，服务端构建保持 2027.01.01.224516。"
+    "- 更新国服资源到 1.0.0.47，修复部分资源包密钥错误导致的启动崩溃；国服本地登录与进入地图已验证。",
+    "- 修复官方客户端与启动器安装目录分离、旧客户端路径失效时无法正确检测的问题。",
+    "- 服务端更新或回退前确认游戏和服务端已退出并复核文件完整性；更新流程不再清理已有玩家备份。",
+    "- 服务端构建更新为 2027.01.02.205045。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.3/v0.1.2.3-launcher.bin",
-      "sha256": "4fdf6020ef92fa3773d5aa81d1f7c6d5609868646c129d9a7f377beb5110aff8",
-      "size": 4649984,
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.4/v0.1.2.4-launcher.bin",
+      "sha256": "7fc5c6cf031c945270803b37d28395ef2a62cc48f7b12d89b01a370e44041c68",
+      "size": 4659200,
       "target": "开始游戏.exe"
+    },
+    {
+      "name": "bridge-start-inject-watch",
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.4/v0.1.2.4-bridge-start-inject-watch.bin",
+      "sha256": "c91a8baf06325f73cc8f593dda4d6af93eb8b3708a226d4851bdd6740cd5154f",
+      "size": 4434,
+      "target": "bridge/Start-Inject-Watch.ps1"
     }
   ],
   "server": {
-    "version": "2027.01.01.224516",
-    "size": 102236985,
-    "sha256": "296a383b65f2014563e342e14940337b71fdeee0d11c1502ce4ed1f6218c5f73",
-    "build_sha256": "cac228b89e1c1b37e7c92ad71ea6ed132682880a1fbc117939bcbe85d63dd95d",
-    "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.1/KVTX82NM_v0.1.2.1.zip"
+    "version": "2027.01.02.205045",
+    "size": 102305768,
+    "sha256": "e4fae3e859ac359da6f8f225c65b959b5ff11b66e82ac0bdafb3747cab5c3a21",
+    "build_sha256": "e33fbbb2819c000105cf168f5b2391ba11cb8dfeaab96d24b2eb529a5f19e81c",
+    "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.4/KVTX82NM_v0.1.2.4.zip"
   }
 }
