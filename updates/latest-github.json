@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "version": "0.1.2.2",
+  "version": "0.1.2.3",
   "release_date": "2027-01-02",
   "notes": [
-    "- 修复未登录时将已更新资源误判为基础版本的问题，仍会拦截真实的版本不匹配。",
-    "- 存档页改为显示角色数量和游戏内货币名称，移除文字头像。",
-    "- 新增账号服务配置检查。此补丁不改变登录认证，配置不一致导致的登录失败仍未解决。"
+    "- 启动器启动和本地启动时自动同步账号服务的通信公钥，修复首次安装或更新后登录请求被拒绝的问题。",
+    "- 在线更新不再固定或覆盖每套安装独立的账号通信配置。",
+    "- 此补丁仅更新启动器，服务端构建保持 2027.01.01.224516。"
   ],
   "components": [
     {
       "name": "launcher",
-      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.2/v0.1.2.2-launcher.bin",
-      "sha256": "5d13e24e4704f7614b42e558dd8c3d57662c65c9d0112b2c1a9b264eb603825f",
-      "size": 4642816,
+      "url": "https://github.com/hoursming/KVTX82NM/releases/download/v0.1.2.3/v0.1.2.3-launcher.bin",
+      "sha256": "4fdf6020ef92fa3773d5aa81d1f7c6d5609868646c129d9a7f377beb5110aff8",
+      "size": 4649984,
       "target": "开始游戏.exe"
     }
   ],
